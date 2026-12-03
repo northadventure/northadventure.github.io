@@ -19,9 +19,9 @@ Neural networks enable generalization and interpolation.
 
 But the fun begins with **trial and error** where a machine learns from **tons of failures**.  
 Imitation reproduces, but **action** **discovers**.  
-We are all discovered beings of ongoing **evolution**, emerging from **uncertainty**, in all our **diversity**.
+Our ongoing **evolution** emerges from **uncertainty** and unfolds through our **diversity**.
 
-<div style="text-align: right;">And we are all failures.</div>
+<div style="text-align: right;">And we are all discovered beings.</div>
 </div>
 
 <hr class="intro-divider">
@@ -37,11 +37,11 @@ Earned my M.S. and Ph.D. from SNU at the <strong><a href="https://bi.snu.ac.kr/"
 <div class="content-row">
 <h3>Research Focus</h3>
 <div class="content-body" style="font-family: Georgia, 'Times New Roman', serif; font-size: 16px; line-height: 1.65; color: #727272;" markdown="1">
-<span style="color: #444444;">Experience-driven Learning, Reinforcement Learning, Robotics & Simulation, Behavioral Diversity, Sequential Discovery, Autonomous System</span><br/>
+<span style="color: #444444;">Self-Supervised Generative Reinforcement Learning, Interdisciplinary Reinforcement Learning (Cognitive Science, Robotics, Art, and Economics), and Autonomous Agents in Complex Environments</span><br/>
 
 CS to CS, CS to AI.
-Excited to make something, became curious about intelligence.
-Now I'm one of the most serious people about the importance of experience-based learning.
+Found joy in creating things, became curious about intelligence.
+Now I'm one of the most serious people about the importance of experience-driven learning.
 There's so much data, growing exponentially. Data-driven methods have advanced explosively, and still are.
 On the other hand, the role of experience seems a bit hidden, despite having so much potential.
 <span style="color: #444444;">It's time to shine: to fill the gaps in dynamics, creativity, and agency.</span>
