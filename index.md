@@ -38,7 +38,7 @@ Earned my M.S. and Ph.D. from SNU at the <strong><a href="https://bi.snu.ac.kr/"
 <div class="content-row">
 <h3>Research Focus</h3>
 <div class="content-body" style="font-family: Georgia, 'Times New Roman', serif; font-size: 16px; line-height: 1.65; color: #727272;" markdown="1">
-<span style="color: #444444;">Self-Supervised Generative Reinforcement Learning (<a href="{{ '/assets/Doctoral_thesis.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Doctoral Thesis</a>), Interdisciplinary Reinforcement Learning (Cognitive Science, Robotics, Art, and Economics), and Autonomous Agents in Complex Environments</span><br/>
+<span style="color: #444444;">Self-Supervised Generative Reinforcement Learning (<a class="thesis-link" href="{{ '/assets/Doctoral_thesis.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Doctoral Thesis</a>), Interdisciplinary Reinforcement Learning (Cognitive Science, Robotics, Art, and Economics), and Autonomous Agents in Complex Environments</span><br/>
 
 CS to CS, CS to AI.
 Found joy in creating things, became curious about intelligence.

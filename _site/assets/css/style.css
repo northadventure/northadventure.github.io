@@ -280,6 +280,11 @@ a:hover, a:focus-visible {
   color: #069;
   font-weight: bold; }
 
+a.thesis-link:hover,
+a.thesis-link:focus-visible {
+  font-weight: 400;
+  text-decoration: underline; }
+
 header a:hover,
 header a:focus-visible {
   color: #267CB9;
